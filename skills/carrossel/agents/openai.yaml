@@ -1,0 +1,6 @@
+interface:
+  display_name: "Carrosséis"
+  short_description: "Cria e revisa carrosséis com referências verificadas"
+  default_prompt: "Use $carrossel para escolher uma direção visual e criar um carrossel com todas as páginas revisadas."
+policy:
+  allow_implicit_invocation: true

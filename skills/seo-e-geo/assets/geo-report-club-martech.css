@@ -1,0 +1,53 @@
+/*
+ * Tema Club Martech para o relatório PDF da suíte geo-seo-claude.
+ *
+ * Carregue DEPOIS do CSS original, como segundo --css do pandoc:
+ *   --css ~/.claude/skills/geo/templates/geo-report-style.css \
+ *   --css "seo-e-geo/assets/geo-report-club-martech.css"
+ *
+ * Só redefine tokens e a capa. Não copie regras do original para cá —
+ * quando a suíte atualizar o CSS base, este arquivo continua válido.
+ * Valores de marca: identidade visual do Club Martech; troque pelos da sua marca.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --navy:    #000000;   /* fundo da capa: preto puro, nunca cinza */
+  --blue:    #4B3C9C;   /* violeta escuro */
+  --accent:  #7B63FF;   /* violeta primário */
+  --teal:    #9B8AFF;   /* violeta claro */
+  --info:    #7B63FF;
+  --text:    #000000;
+  --muted:   #4B3C9C;
+  --light:   #FFFFFF;   /* fundos só preto ou branco */
+  --border:  rgba(0, 0, 0, 0.08);
+}
+
+body,
+.cover-eyebrow,
+.cover-domain,
+.cover-meta-item .label,
+.cover-meta-item .value {
+  font-family: 'Work Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+h1, h2, h3, h4 { font-family: 'Work Sans', sans-serif; letter-spacing: -0.3px; }
+
+/* Capa no gradiente oficial da marca */
+#cover-section {
+  background: linear-gradient(165deg, #4B3C9C 0%, #7B63FF 50%, #9B8AFF 100%);
+}
+
+#cover-section .cover-eyebrow { letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* Badge de score: branco sobre o gradiente, número em violeta escuro */
+.geo-score-badge { background: #FFFFFF; color: #4B3C9C; }
+.geo-score-badge .score-label { color: #4B3C9C; }
+
+/* CTA/links em violeta, botões com raio 60px (padrão da marca) */
+a { color: #7B63FF; }
+.btn, button { border-radius: 60px; background: #7B63FF; color: #FFFFFF; }
+
+/* Rodapé de página */
+@page { @bottom-left { font-family: 'Work Sans', sans-serif; color: #4B3C9C; } }

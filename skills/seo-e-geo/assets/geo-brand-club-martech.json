@@ -1,0 +1,22 @@
+{
+  "_comment": "Exemplo de brand config (marca Club Martech) para o helper white-label da suíte geo-seo-claude (white-label/brand_config.py da suíte). Uso: from brand_config import load_brand; brand = load_brand('<este arquivo>'). Troque nome, site, contato e cores pelos da sua marca.",
+
+  "name": "Club Martech",
+  "cover_tag": "Auditoria de GEO — visibilidade em buscadores de IA",
+  "website": "clubmartech.com.br",
+  "phone": "",
+  "contact_name": "",
+
+  "colors": {
+    "primary": "#7B63FF",
+    "primary_bright": "#9B8AFF",
+    "secondary": "#4B3C9C",
+    "bg_deep": "#000000",
+    "bg_dark": "#000000",
+    "bg_card": "#000000",
+    "border": "#4B3C9C",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#9B8AFF",
+    "text_accent": "#7B63FF"
+  }
+}
